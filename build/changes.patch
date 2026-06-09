@@ -1,0 +1,117 @@
+diff --git a/VoiceInk.xcodeproj/project.pbxproj b/VoiceInk.xcodeproj/project.pbxproj
+index 057c202..ea76528 100644
+--- a/VoiceInk.xcodeproj/project.pbxproj
++++ b/VoiceInk.xcodeproj/project.pbxproj
+@@ -480,7 +480,7 @@
+ 				ENABLE_PREVIEWS = YES;
+ 				GENERATE_INFOPLIST_FILE = YES;
+ 				INFOPLIST_FILE = VoiceInk/Info.plist;
+-				INFOPLIST_KEY_CFBundleDisplayName = VoiceInk;
++				INFOPLIST_KEY_CFBundleDisplayName = MyInk;
+ 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+ 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+ 				LD_RUNPATH_SEARCH_PATHS = (
+@@ -514,7 +514,7 @@
+ 				ENABLE_PREVIEWS = YES;
+ 				GENERATE_INFOPLIST_FILE = YES;
+ 				INFOPLIST_FILE = VoiceInk/Info.plist;
+-				INFOPLIST_KEY_CFBundleDisplayName = VoiceInk;
++				INFOPLIST_KEY_CFBundleDisplayName = MyInk;
+ 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+ 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+ 				LD_RUNPATH_SEARCH_PATHS = (
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png
+index 200ce16..f3f883e 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png
+index cdf0b82..4303d4b 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png
+index 629d655..1a41f08 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png
+index 8a5a288..149b2ef 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png
+index ea162ee..560d71a 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png
+index dbce349..09c7c32 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png differ
+diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png
+index 5212c8d..526db1c 100644
+Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png differ
+diff --git a/VoiceInk/Info.plist b/VoiceInk/Info.plist
+index e10573b..a8bb8bb 100644
+--- a/VoiceInk/Info.plist
++++ b/VoiceInk/Info.plist
+@@ -2,6 +2,8 @@
+ <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+ <plist version="1.0">
+ <dict>
++	<key>CFBundleDisplayName</key>
++	<string>MyInk</string>
+ 	<key>SUEnableInstallerLauncherService</key>
+ 	<true/>
+ 	<key>SUFeedURL</key>
+diff --git a/VoiceInk/Views/AI Models/ModelManagementView.swift b/VoiceInk/Views/AI Models/ModelManagementView.swift
+index 78ef61b..77cdd80 100644
+--- a/VoiceInk/Views/AI Models/ModelManagementView.swift	
++++ b/VoiceInk/Views/AI Models/ModelManagementView.swift	
+@@ -126,7 +126,7 @@ struct ModelManagementView: View {
+             HStack {
+                 // Modern compact pill switcher
+                 HStack(spacing: 12) {
+-                    ForEach(ModelFilter.allCases, id: \.self) { filter in
++                    ForEach([ModelFilter.recommended, .local], id: \.self) { filter in
+                         Button(action: {
+                             withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
+                                 selectedFilter = filter
+@@ -307,10 +307,10 @@ struct ModelManagementView: View {
+         switch selectedFilter {
+         case .recommended:
+             return transcriptionModelManager.allAvailableModels.filter {
+-                let recommendedNames = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0", "whisper-large-v3-turbo"]
++                let recommendedNames = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0"]
+                 return recommendedNames.contains($0.name)
+             }.sorted { model1, model2 in
+-                let recommendedOrder = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0", "whisper-large-v3-turbo"]
++                let recommendedOrder = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0"]
+                 let index1 = recommendedOrder.firstIndex(of: model1.name) ?? Int.max
+                 let index2 = recommendedOrder.firstIndex(of: model2.name) ?? Int.max
+                 return index1 < index2
+diff --git a/VoiceInk/Views/ContentView.swift b/VoiceInk/Views/ContentView.swift
+index d2e5a20..cd6ac08 100644
+--- a/VoiceInk/Views/ContentView.swift
++++ b/VoiceInk/Views/ContentView.swift
+@@ -67,12 +67,10 @@ struct ContentView: View {
+     @StateObject private var licenseViewModel = LicenseViewModel()
+ 
+     private var visibleViewTypes: [ViewType] {
+-        ViewType.allCases.filter { viewType in
+-            if viewType == .powerMode {
+-                return powerModeUIFlag
+-            }
+-            return true
+-        }
++        // Trimmed build: hide these from the sidebar. Enum cases are kept so every
++        // switch (icon, detailView, navigateToDestination) still compiles.
++        let hidden: Set<ViewType> = [.powerMode, .dictionary, .license]
++        return ViewType.allCases.filter { !hidden.contains($0) }
+     }
+ 
+     var body: some View {
+diff --git a/VoiceInk/Views/Settings/SettingsView.swift b/VoiceInk/Views/Settings/SettingsView.swift
+index b3988fc..cd5c34a 100644
+--- a/VoiceInk/Views/Settings/SettingsView.swift
++++ b/VoiceInk/Views/Settings/SettingsView.swift
+@@ -215,8 +215,7 @@ struct SettingsView: View {
+                 }
+             }
+ 
+-            // MARK: - Power Mode
+-            PowerModeSection()
++            // Power Mode section hidden in this trimmed build
+ 
+             // MARK: - Interface
+             Section("Interface") {
