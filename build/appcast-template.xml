@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Шаблон Sparkle appcast для MyInk.
+
+  Обычно этот файл генерируется автоматически утилитой `generate_appcast`
+  (она сама подпишет .zip, проставит sparkle:edSignature, length и version).
+  Здесь — для понимания структуры и на случай ручной правки.
+
+  Публикуется по адресу из Info.plist:
+    https://xminor-1.github.io/MyInk/appcast.xml
+  <enclosure url> должен указывать на ассет GitHub Release.
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>MyInk</title>
+    <link>https://xminor-1.github.io/MyInk/appcast.xml</link>
+    <description>Обновления MyInk</description>
+    <language>ru</language>
+
+    <item>
+      <title>MyInk 2.1</title>
+      <description><![CDATA[
+        <ul>
+          <li>Полностью убрана оплата и пробный период.</li>
+          <li>Авто-обновления теперь приходят напрямую от MyInk.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 18 Jun 2026 12:00:00 +0000</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/xMinor-1/MyInk/releases/download/v2.1/MyInk.app.zip"
+        sparkle:edSignature="ЗАПОЛНИТ_generate_appcast_ИЛИ_sign_update"
+        length="0"
+        type="application/octet-stream" />
+    </item>
+
+  </channel>
+</rss>

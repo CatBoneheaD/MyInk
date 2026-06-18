@@ -1,8 +1,16 @@
 diff --git a/VoiceInk.xcodeproj/project.pbxproj b/VoiceInk.xcodeproj/project.pbxproj
-index 057c202..ea76528 100644
+index 7968811..c3a9f59 100644
 --- a/VoiceInk.xcodeproj/project.pbxproj
 +++ b/VoiceInk.xcodeproj/project.pbxproj
-@@ -480,7 +480,7 @@
+@@ -478,14 +478,14 @@
+ 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+ 				CODE_SIGN_STYLE = Automatic;
+ 				COMBINE_HIDPI_IMAGES = YES;
+-				CURRENT_PROJECT_VERSION = 201;
++				CURRENT_PROJECT_VERSION = 210;
+ 				DEVELOPMENT_ASSET_PATHS = "\"VoiceInk/Preview Content\"";
+ 				DEVELOPMENT_TEAM = V6J6A3VWY2;
+ 				ENABLE_HARDENED_RUNTIME = YES;
  				ENABLE_PREVIEWS = YES;
  				GENERATE_INFOPLIST_FILE = YES;
  				INFOPLIST_FILE = VoiceInk/Info.plist;
@@ -11,7 +19,24 @@ index 057c202..ea76528 100644
  				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
  				INFOPLIST_KEY_NSHumanReadableCopyright = "";
  				LD_RUNPATH_SEARCH_PATHS = (
-@@ -514,7 +514,7 @@
+@@ -493,7 +493,7 @@
+ 					"@executable_path/../Frameworks",
+ 				);
+ 				MACOSX_DEPLOYMENT_TARGET = 14.4;
+-				MARKETING_VERSION = 2.0;
++				MARKETING_VERSION = 2.1;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.prakashjoshipax.VoiceInk;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG ENABLE_NATIVE_SPEECH_ANALYZER $(inherited)";
+@@ -512,14 +512,14 @@
+ 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+ 				CODE_SIGN_STYLE = Automatic;
+ 				COMBINE_HIDPI_IMAGES = YES;
+-				CURRENT_PROJECT_VERSION = 201;
++				CURRENT_PROJECT_VERSION = 210;
+ 				DEVELOPMENT_ASSET_PATHS = "\"VoiceInk/Preview Content\"";
+ 				DEVELOPMENT_TEAM = V6J6A3VWY2;
+ 				ENABLE_HARDENED_RUNTIME = YES;
  				ENABLE_PREVIEWS = YES;
  				GENERATE_INFOPLIST_FILE = YES;
  				INFOPLIST_FILE = VoiceInk/Info.plist;
@@ -20,32 +45,20 @@ index 057c202..ea76528 100644
  				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
  				INFOPLIST_KEY_NSHumanReadableCopyright = "";
  				LD_RUNPATH_SEARCH_PATHS = (
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png
-index 200ce16..f3f883e 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/1024-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png
-index cdf0b82..4303d4b 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/128-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png
-index 629d655..1a41f08 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/16-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png
-index 8a5a288..149b2ef 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/256-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png
-index ea162ee..560d71a 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/32-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png
-index dbce349..09c7c32 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/512-mac.png differ
-diff --git a/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png b/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png
-index 5212c8d..526db1c 100644
-Binary files a/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png and b/VoiceInk/Assets.xcassets/AppIcon.appiconset/64-mac.png differ
+@@ -527,7 +527,7 @@
+ 					"@executable_path/../Frameworks",
+ 				);
+ 				MACOSX_DEPLOYMENT_TARGET = 14.4;
+-				MARKETING_VERSION = 2.0;
++				MARKETING_VERSION = 2.1;
+ 				PRODUCT_BUNDLE_IDENTIFIER = com.prakashjoshipax.VoiceInk;
+ 				PRODUCT_NAME = "$(TARGET_NAME)";
+ 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENABLE_NATIVE_SPEECH_ANALYZER $(inherited)";
 diff --git a/VoiceInk/Info.plist b/VoiceInk/Info.plist
-index e10573b..a8bb8bb 100644
+index 39a31a7..cdde792 100644
 --- a/VoiceInk/Info.plist
 +++ b/VoiceInk/Info.plist
-@@ -2,6 +2,8 @@
+@@ -2,12 +2,14 @@
  <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
  <plist version="1.0">
  <dict>
@@ -54,64 +67,2258 @@ index e10573b..a8bb8bb 100644
  	<key>SUEnableInstallerLauncherService</key>
  	<true/>
  	<key>SUFeedURL</key>
-diff --git a/VoiceInk/Views/AI Models/ModelManagementView.swift b/VoiceInk/Views/AI Models/ModelManagementView.swift
-index 78ef61b..77cdd80 100644
---- a/VoiceInk/Views/AI Models/ModelManagementView.swift	
-+++ b/VoiceInk/Views/AI Models/ModelManagementView.swift	
-@@ -126,7 +126,7 @@ struct ModelManagementView: View {
-             HStack {
-                 // Modern compact pill switcher
-                 HStack(spacing: 12) {
--                    ForEach(ModelFilter.allCases, id: \.self) { filter in
-+                    ForEach([ModelFilter.recommended, .local], id: \.self) { filter in
-                         Button(action: {
-                             withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
-                                 selectedFilter = filter
-@@ -307,10 +307,10 @@ struct ModelManagementView: View {
-         switch selectedFilter {
-         case .recommended:
-             return transcriptionModelManager.allAvailableModels.filter {
--                let recommendedNames = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0", "whisper-large-v3-turbo"]
-+                let recommendedNames = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0"]
-                 return recommendedNames.contains($0.name)
-             }.sorted { model1, model2 in
--                let recommendedOrder = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0", "whisper-large-v3-turbo"]
-+                let recommendedOrder = ["ggml-base.en", "parakeet-tdt-0.6b-v2", "ggml-large-v3-turbo-q5_0"]
-                 let index1 = recommendedOrder.firstIndex(of: model1.name) ?? Int.max
-                 let index2 = recommendedOrder.firstIndex(of: model2.name) ?? Int.max
-                 return index1 < index2
-diff --git a/VoiceInk/Views/ContentView.swift b/VoiceInk/Views/ContentView.swift
-index d2e5a20..cd6ac08 100644
---- a/VoiceInk/Views/ContentView.swift
-+++ b/VoiceInk/Views/ContentView.swift
-@@ -67,12 +67,10 @@ struct ContentView: View {
-     @StateObject private var licenseViewModel = LicenseViewModel()
- 
-     private var visibleViewTypes: [ViewType] {
--        ViewType.allCases.filter { viewType in
--            if viewType == .powerMode {
--                return powerModeUIFlag
--            }
--            return true
--        }
-+        // Trimmed build: hide these from the sidebar. Enum cases are kept so every
-+        // switch (icon, detailView, navigateToDestination) still compiles.
-+        let hidden: Set<ViewType> = [.powerMode, .dictionary, .license]
-+        return ViewType.allCases.filter { !hidden.contains($0) }
+-	<string>https://beingpax.github.io/VoiceInk/appcast.xml</string>
++	<string>https://xminor-1.github.io/MyInk/appcast.xml</string>
+ 	<key>SUPublicEDKey</key>
+-	<string>gnXep9+mzNXFSbX0jU7CpLtubcQ5WVfVGe0BxsSdS40=</string>
++	<string>REPLACE_WITH_YOUR_SPARKLE_PUBLIC_KEY</string>
+ 	<key>LSUIElement</key>
+ 	<false/>
+ 	<key>SUEnableAutomaticChecks</key>
+diff --git a/VoiceInk/Models/LicenseViewModel.swift b/VoiceInk/Models/LicenseViewModel.swift
+index dc3ae5b..65bced6 100644
+--- a/VoiceInk/Models/LicenseViewModel.swift
++++ b/VoiceInk/Models/LicenseViewModel.swift
+@@ -1,7 +1,17 @@
+ import Foundation
+-import AppKit
+-import os
+-
++import SwiftUI
++
++// MyInk: платный замок вырезан полностью.
++//
++// В оригинальном VoiceInk этот класс управлял триалом и лицензией: считал
++// дни пробного периода, ходил на сервер Polar за активацией и блокировал
++// работу по истечении триала. Весь этот механизм (PolarService,
++// LicenseManager, Obfuscator, экраны лицензии и nag-сообщения) удалён.
++//
++// Класс намеренно оставлен тонкой заглушкой, а не удалён целиком: на его тип
++// LicenseState и методы всё ещё ссылается код онбординга, поэтому удаление
++// типа сломало бы сборку. Заглушка сообщает всему приложению, что лицензия
++// всегда активна, и ничего никуда не отправляет.
+ @MainActor
+ class LicenseViewModel: ObservableObject {
+     enum LicenseState: Equatable {
+@@ -11,249 +21,18 @@ class LicenseViewModel: ObservableObject {
+         case licensed
      }
  
-     var body: some View {
-diff --git a/VoiceInk/Views/Settings/SettingsView.swift b/VoiceInk/Views/Settings/SettingsView.swift
-index b3988fc..cd5c34a 100644
---- a/VoiceInk/Views/Settings/SettingsView.swift
-+++ b/VoiceInk/Views/Settings/SettingsView.swift
-@@ -215,8 +215,7 @@ struct SettingsView: View {
+-    @Published private(set) var licenseState: LicenseState = .unlicensed
+-    @Published var licenseKey: String = ""
+-    @Published var isValidating = false
+-    @Published var validationMessage: String?
+-    @Published var validationSuccess: Bool = false
+-    @Published private(set) var activationsLimit: Int = 0
+-
+-    private let trialPeriodDays = 7
+-    private let polarService = PolarService()
+-    private let logger = Logger(subsystem: "com.prakashjoshipax.voiceink", category: "LicenseViewModel")
+-    private let userDefaults = UserDefaults.standard
+-    private let licenseManager = LicenseManager.shared
+-
+-    init() {
+-        #if LOCAL_BUILD
+-        licenseState = .licensed
+-        #else
+-        loadLicenseState()
+-        #endif
+-    }
+-
+-    func startTrial() {
+-        let didStartTrial = licenseManager.startTrialIfNeeded()
+-        refreshTrialState()
+-        NotificationCenter.default.post(name: .licenseStatusChanged, object: nil)
+-
+-        if didStartTrial {
+-            requestLicenseCelebration()
+-        }
+-    }
+-
+-    private func loadLicenseState() {
+-        // Check for existing license key
+-        if let storedLicenseKey = licenseManager.licenseKey {
+-            self.licenseKey = storedLicenseKey
+-
+-            // If we have a license key, trust that it's licensed
+-            // Skip server validation on startup
+-            if licenseManager.activationId != nil || !userDefaults.bool(forKey: "VoiceInkLicenseRequiresActivation") {
+-                licenseState = .licensed
+-                activationsLimit = userDefaults.activationsLimit
+-                return
+-            }
+-        }
+-
+-        if let trialStartDate = licenseManager.trialStartDate {
+-            refreshTrialState(from: trialStartDate)
+-        } else {
+-            setUnlicensedState()
+-        }
+-    }
+-
+-    var isLicensed: Bool {
+-        if case .licensed = licenseState {
+-            return true
+-        }
+-
+-        return false
+-    }
+-
+-    private func setUnlicensedState() {
+-        licenseState = .unlicensed
+-    }
+-
+-    private func refreshTrialState() {
+-        guard let trialStartDate = licenseManager.trialStartDate else {
+-            setUnlicensedState()
+-            return
+-        }
+-
+-        refreshTrialState(from: trialStartDate)
+-    }
+-
+-    private func refreshTrialState(from trialStartDate: Date) {
+-        let daysSinceTrialStart = Calendar.current.dateComponents([.day], from: trialStartDate, to: Date()).day ?? 0
++    // Всегда лицензировано. Состояние неизменно.
++    @Published private(set) var licenseState: LicenseState = .licensed
+ 
+-        if daysSinceTrialStart >= trialPeriodDays {
+-            licenseState = .trialExpired
+-        } else {
+-            licenseState = .trial(daysRemaining: trialPeriodDays - daysSinceTrialStart)
+-        }
+-    }
+-    
+-    var canUseApp: Bool {
+-        switch licenseState {
+-        case .licensed, .trial:
+-            return true
+-        case .unlicensed, .trialExpired:
+-            return false
+-        }
+-    }
+-
+-    var usageRestrictionMessage: String? {
+-        switch licenseState {
+-        case .unlicensed, .trialExpired:
+-            return String(
+-                format: String(localized: "Your trial has ended. Upgrade to VoiceInk Pro at %@"),
+-                "tryvoiceink.com/buy"
+-            )
+-        case .trial, .licensed:
+-            return nil
+-        }
+-    }
+-    
+-    func openPurchaseLink() {
+-        if let url = URL(string: "https://tryvoiceink.com/buy") {
+-            NSWorkspace.shared.open(url)
+-        }
+-    }
+-    
+-    func validateLicense() async {
+-        let normalizedLicenseKey = licenseKey.trimmingCharacters(in: .whitespacesAndNewlines)
+-
+-        guard !normalizedLicenseKey.isEmpty else {
+-            validationSuccess = false
+-            validationMessage = String(localized: "Please enter a license key")
+-            return
+-        }
+-        
+-        licenseKey = normalizedLicenseKey
+-        isValidating = true
+-        validationSuccess = false
+-        validationMessage = nil
+-        
+-        do {
+-            // First, check if the license is valid and if it requires activation
+-            let licenseCheck = try await polarService.checkLicenseRequiresActivation(normalizedLicenseKey)
+-            
+-            if !licenseCheck.isValid {
+-                validationSuccess = false
+-                validationMessage = String(localized: "This license has been revoked or disabled. Please contact support.")
+-                isValidating = false
+-                return
+-            }
+-            
+-            // Handle based on whether activation is required
+-            if licenseCheck.requiresActivation {
+-                // If we already have an activation ID, try to validate with it first
+-                if let existingActivationId = licenseManager.activationId {
+-                    let isValid = (try? await polarService.validateLicenseKeyWithActivation(normalizedLicenseKey, activationId: existingActivationId)) ?? false
+-                    if isValid {
+-                        let limit = licenseCheck.activationsLimit ?? userDefaults.activationsLimit
+-                        licenseManager.licenseKey = normalizedLicenseKey
+-                        userDefaults.set(true, forKey: "VoiceInkLicenseRequiresActivation")
+-                        activationsLimit = limit
+-                        userDefaults.activationsLimit = limit
+-                        completeSuccessfulValidation(message: String(localized: "License activated successfully!"))
+-                        isValidating = false
+-                        return
+-                    }
+-                    // Activation is stale (deleted from portal) — clear it and create a new one
+-                    licenseManager.activationId = nil
+-                }
+-
+-                // Need to create a new activation
+-                let (newActivationId, limit) = try await polarService.activateLicenseKey(normalizedLicenseKey)
+-
+-                // Store activation details
+-                licenseManager.licenseKey = normalizedLicenseKey
+-                licenseManager.activationId = newActivationId
+-                userDefaults.set(true, forKey: "VoiceInkLicenseRequiresActivation")
+-                self.activationsLimit = limit
+-                userDefaults.activationsLimit = limit
+-
+-            } else {
+-                // This license doesn't require activation (unlimited devices)
+-                licenseManager.licenseKey = normalizedLicenseKey
+-                licenseManager.activationId = nil
+-                userDefaults.set(false, forKey: "VoiceInkLicenseRequiresActivation")
+-                self.activationsLimit = licenseCheck.activationsLimit ?? 0
+-                userDefaults.activationsLimit = licenseCheck.activationsLimit ?? 0
+-
+-                // Update the license state for unlimited license
+-                completeSuccessfulValidation(message: String(localized: "License validated successfully!"))
+-                isValidating = false
+-                return
+-            }
+-            
+-            // Update the license state for activated license
+-            completeSuccessfulValidation(message: String(localized: "License activated successfully!"))
++    var isLicensed: Bool { true }
+ 
+-        } catch LicenseError.keyNotFound {
+-            validationSuccess = false
+-            validationMessage = String(localized: "License key not found. Please double-check your key and try again.")
+-        } catch LicenseError.activationLimitReached {
+-            validationSuccess = false
+-            validationMessage = String(localized: "This license has reached its device limit. Visit the License Management Portal to deactivate other devices.")
+-        } catch LicenseError.serverError(let code) {
+-            validationSuccess = false
+-            validationMessage = String(
+-                format: String(localized: "Server error (%d). Please try again later or contact support."),
+-                code
+-            )
+-        } catch let urlError as URLError {
+-            validationSuccess = false
+-            logger.error("🔑 License network error: \(urlError, privacy: .public)")
+-            validationMessage = String(localized: "Could not reach the server. Please check your internet connection and try again.")
+-        } catch {
+-            validationSuccess = false
+-            logger.error("🔑 Unexpected license error: \(error, privacy: .public)")
+-            validationMessage = String(
+-                format: String(localized: "An unexpected error occurred. Please try again or contact support at %@"),
+-                "support@tryvoiceink.com"
+-            )
+-        }
+-        
+-        isValidating = false
+-    }
+-
+-    private func completeSuccessfulValidation(message: String) {
+-        licenseState = .licensed
+-        validationSuccess = true
+-        validationMessage = message
+-        NotificationCenter.default.post(name: .licenseStatusChanged, object: nil)
+-        requestLicenseCelebration()
+-    }
+-
+-    private func requestLicenseCelebration() {
+-        NotificationCenter.default.post(name: .licenseCelebrationRequested, object: nil)
+-    }
+-    
+-    func removeLicense() {
+-        // Remove only the license credentials. Trial history stays intact.
+-        licenseManager.removeStoredLicense()
++    // Приложение можно использовать без ограничений.
++    var canUseApp: Bool { true }
+ 
+-        // Reset UserDefaults flags
+-        userDefaults.set(false, forKey: "VoiceInkLicenseRequiresActivation")
+-        userDefaults.activationsLimit = 0
++    // Никаких сообщений об оплате/триале.
++    var usageRestrictionMessage: String? { nil }
+ 
+-        licenseKey = ""
+-        validationMessage = nil
+-        validationSuccess = false
+-        activationsLimit = 0
+-        loadLicenseState()
+-        NotificationCenter.default.post(name: .licenseStatusChanged, object: nil)
+-    }
+-}
+-
+-
+-// UserDefaults extension for non-sensitive license settings
+-extension UserDefaults {
+-    var activationsLimit: Int {
+-        get { integer(forKey: "VoiceInkActivationsLimit") }
+-        set { set(newValue, forKey: "VoiceInkActivationsLimit") }
+-    }
++    // Заглушки: триал не нужен, активация не нужна.
++    func startTrial() {}
++    func validateLicense() async {}
+ }
+diff --git a/VoiceInk/Services/LicenseManager.swift b/VoiceInk/Services/LicenseManager.swift
+deleted file mode 100644
+index 2b12c95..0000000
+--- a/VoiceInk/Services/LicenseManager.swift
++++ /dev/null
+@@ -1,85 +0,0 @@
+-import Foundation
+-import os
+-
+-/// Manages license data using secure Keychain storage (non-syncable, device-local).
+-final class LicenseManager {
+-    static let shared = LicenseManager()
+-
+-    private let keychain = KeychainService.shared
+-    private let logger = Logger(subsystem: "com.prakashjoshipax.voiceink", category: "LicenseManager")
+-
+-    private let licenseKeyIdentifier = "voiceink.license.key"
+-    private let trialStartDateIdentifier = "voiceink.license.trialStartDate"
+-    private let activationIdIdentifier = "voiceink.license.activationId"
+-
+-    private init() {}
+-
+-    // MARK: - License Key
+-
+-    var licenseKey: String? {
+-        get { keychain.getString(forKey: licenseKeyIdentifier, syncable: false) }
+-        set {
+-            if let value = newValue {
+-                keychain.save(value, forKey: licenseKeyIdentifier, syncable: false)
+-            } else {
+-                keychain.delete(forKey: licenseKeyIdentifier, syncable: false)
+-            }
+-        }
+-    }
+-
+-    // MARK: - Trial Start Date
+-
+-    private(set) var trialStartDate: Date? {
+-        get {
+-            guard let data = keychain.getData(forKey: trialStartDateIdentifier, syncable: false),
+-                  let timestamp = String(data: data, encoding: .utf8),
+-                  let timeInterval = Double(timestamp) else {
+-                return nil
+-            }
+-            return Date(timeIntervalSince1970: timeInterval)
+-        }
+-        set {
+-            if let date = newValue {
+-                let timestamp = String(date.timeIntervalSince1970)
+-                keychain.save(timestamp, forKey: trialStartDateIdentifier, syncable: false)
+-            } else {
+-                keychain.delete(forKey: trialStartDateIdentifier, syncable: false)
+-            }
+-        }
+-    }
+-
+-    @discardableResult
+-    func startTrialIfNeeded() -> Bool {
+-        guard trialStartDate == nil else {
+-            return false
+-        }
+-
+-        trialStartDate = Date()
+-        return true
+-    }
+-
+-    // MARK: - Activation ID
+-
+-    var activationId: String? {
+-        get { keychain.getString(forKey: activationIdIdentifier, syncable: false) }
+-        set {
+-            if let value = newValue {
+-                keychain.save(value, forKey: activationIdIdentifier, syncable: false)
+-            } else {
+-                keychain.delete(forKey: activationIdIdentifier, syncable: false)
+-            }
+-        }
+-    }
+-
+-    func removeStoredLicense() {
+-        licenseKey = nil
+-        activationId = nil
+-    }
+-
+-    /// Removes all license data (for license removal/reset).
+-    func removeAll() {
+-        licenseKey = nil
+-        trialStartDate = nil
+-        activationId = nil
+-    }
+-}
+diff --git a/VoiceInk/Services/Obfuscator.swift b/VoiceInk/Services/Obfuscator.swift
+deleted file mode 100644
+index 777860e..0000000
+--- a/VoiceInk/Services/Obfuscator.swift
++++ /dev/null
+@@ -1,62 +0,0 @@
+-import Foundation
+-import IOKit
+-
+-/// Simple utility to obfuscate sensitive data stored in UserDefaults
+-struct Obfuscator {
+-    
+-    /// Encodes a string using Base64 with a device-specific salt
+-    static func encode(_ string: String, salt: String) -> String {
+-        let salted = salt + string + salt
+-        let data = Data(salted.utf8)
+-        return data.base64EncodedString()
+-    }
+-    
+-    /// Decodes a Base64 string using a device-specific salt
+-    static func decode(_ base64: String, salt: String) -> String? {
+-        guard let data = Data(base64Encoded: base64),
+-              let salted = String(data: data, encoding: .utf8) else {
+-            return nil
+-        }
+-        
+-        // Remove the salt from both ends
+-        guard salted.hasPrefix(salt), salted.hasSuffix(salt) else { 
+-            return nil 
+-        }
+-        
+-        return String(salted.dropFirst(salt.count).dropLast(salt.count))
+-    }
+-    
+-    /// Gets a device-specific identifier to use as salt
+-    /// Uses the same logic as PolarService for consistency
+-    static func getDeviceIdentifier() -> String {
+-        // Try to get Mac serial number first
+-        if let serialNumber = getMacSerialNumber() {
+-            return serialNumber
+-        }
+-        
+-        // Fallback to stored UUID
+-        let defaults = UserDefaults.standard
+-        if let storedId = defaults.string(forKey: "VoiceInkDeviceIdentifier") {
+-            return storedId
+-        }
+-        
+-        // Create and store new UUID
+-        let newId = UUID().uuidString
+-        defaults.set(newId, forKey: "VoiceInkDeviceIdentifier")
+-        return newId
+-    }
+-    
+-    /// Try to get the Mac serial number
+-    private static func getMacSerialNumber() -> String? {
+-        let platformExpert = IOServiceGetMatchingService(kIOMainPortDefault, IOServiceMatching("IOPlatformExpertDevice"))
+-        if platformExpert == 0 { return nil }
+-        
+-        defer { IOObjectRelease(platformExpert) }
+-        
+-        if let serialNumber = IORegistryEntryCreateCFProperty(platformExpert, "IOPlatformSerialNumber" as CFString, kCFAllocatorDefault, 0) {
+-            return (serialNumber.takeRetainedValue() as? String)?.trimmingCharacters(in: .whitespacesAndNewlines)
+-        }
+-        
+-        return nil
+-    }
+-}
+diff --git a/VoiceInk/Services/PolarService.swift b/VoiceInk/Services/PolarService.swift
+deleted file mode 100644
+index 436dd4f..0000000
+--- a/VoiceInk/Services/PolarService.swift
++++ /dev/null
+@@ -1,169 +0,0 @@
+-import Foundation
+-import IOKit
+-import os
+-
+-class PolarService {
+-    private let organizationId = "6f3d781d-a630-4435-9dba-058486f2d936"
+-    private let baseURL = "https://api.polar.sh"
+-    private let logger = Logger(subsystem: "com.prakashjoshipax.voiceink", category: "PolarService")
+-
+-    private func createRequest(endpoint: String, method: String = "POST") -> URLRequest {
+-        let url = URL(string: "\(baseURL)\(endpoint)")!
+-        var request = URLRequest(url: url)
+-        request.httpMethod = method
+-        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+-        return request
+-    }
+-        
+-    struct LicenseValidationResponse: Codable {
+-        let status: String
+-        let limit_activations: Int?
+-        let id: String?
+-        let activation: ActivationResponse?
+-    }
+-    
+-    struct ActivationResponse: Codable {
+-        let id: String
+-    }
+-    
+-    struct ActivationRequest: Codable {
+-        let key: String
+-        let organization_id: String
+-        let label: String
+-        let meta: [String: String]
+-    }
+-    
+-    struct ActivationResult: Codable {
+-        let id: String
+-        let license_key: LicenseKeyInfo
+-    }
+-    
+-    struct LicenseKeyInfo: Codable {
+-        let limit_activations: Int?
+-        let status: String
+-    }
+-    
+-    // Generate a unique device identifier using shared logic
+-    private func getDeviceIdentifier() -> String {
+-        return Obfuscator.getDeviceIdentifier()
+-    }
+-    
+-    // Check if a license key requires activation
+-    func checkLicenseRequiresActivation(_ key: String) async throws -> (isValid: Bool, requiresActivation: Bool, activationsLimit: Int?) {
+-        var request = createRequest(endpoint: "/v1/customer-portal/license-keys/validate")
+-
+-        let body: [String: Any] = [
+-            "key": key,
+-            "organization_id": organizationId
+-        ]
+-
+-        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+-
+-        let (data, httpResponse) = try await URLSession.shared.data(for: request)
+-
+-        if let httpResponse = httpResponse as? HTTPURLResponse {
+-            if !(200...299).contains(httpResponse.statusCode) {
+-                let errorMsg = String(data: data, encoding: .utf8) ?? "Unknown error"
+-                logger.error("🔑 License validation failed [HTTP \(httpResponse.statusCode)]: \(errorMsg, privacy: .public)")
+-                switch httpResponse.statusCode {
+-                case 404: throw LicenseError.keyNotFound
+-                default:  throw LicenseError.serverError(httpResponse.statusCode)
+-                }
+-            }
+-        }
+-
+-        // Log successful response
+-        let rawResponse = String(data: data, encoding: .utf8) ?? "Unable to decode response"
+-        let statusCode = (httpResponse as? HTTPURLResponse)?.statusCode ?? 0
+-        logger.notice("🔑 License validation success [HTTP \(statusCode)]: \(rawResponse, privacy: .public)")
+-        
+-        let validationResponse = try JSONDecoder().decode(LicenseValidationResponse.self, from: data)
+-        let isValid = validationResponse.status == "granted"
+-        
+-        // If limit_activations is nil or 0, the license doesn't require activation
+-        let requiresActivation = (validationResponse.limit_activations ?? 0) > 0
+-        
+-        return (isValid: isValid, requiresActivation: requiresActivation, activationsLimit: validationResponse.limit_activations)
+-    }
+-    
+-    // Activate a license key on this device
+-    func activateLicenseKey(_ key: String) async throws -> (activationId: String, activationsLimit: Int) {
+-        var request = createRequest(endpoint: "/v1/customer-portal/license-keys/activate")
+-        
+-        let deviceId = getDeviceIdentifier()
+-        let hostname = Host.current().localizedName ?? "Unknown Mac"
+-        
+-        let activationRequest = ActivationRequest(
+-            key: key,
+-            organization_id: organizationId,
+-            label: hostname,
+-            meta: ["device_id": deviceId]
+-        )
+-        
+-        request.httpBody = try JSONEncoder().encode(activationRequest)
+-        
+-        let (data, httpResponse) = try await URLSession.shared.data(for: request)
+-        
+-        if let httpResponse = httpResponse as? HTTPURLResponse {
+-            if !(200...299).contains(httpResponse.statusCode) {
+-                let errorMsg = String(data: data, encoding: .utf8) ?? "Unknown error"
+-                logger.error("🔑 License activation failed [HTTP \(httpResponse.statusCode)]: \(errorMsg, privacy: .public)")
+-                switch httpResponse.statusCode {
+-                case 404: throw LicenseError.keyNotFound
+-                case 403: throw LicenseError.activationLimitReached
+-                default:  throw LicenseError.serverError(httpResponse.statusCode)
+-                }
+-            }
+-        }
+-        
+-        // Log successful response
+-        let rawResponse = String(data: data, encoding: .utf8) ?? "Unable to decode response"
+-        let statusCode = (httpResponse as? HTTPURLResponse)?.statusCode ?? 0
+-        logger.notice("🔑 License activation success [HTTP \(statusCode)]: \(rawResponse, privacy: .public)")
+-        
+-        let activationResult = try JSONDecoder().decode(ActivationResult.self, from: data)
+-        
+-        return (activationId: activationResult.id, activationsLimit: activationResult.license_key.limit_activations ?? 0)
+-    }
+-    
+-    // Validate a license key with an activation ID
+-    func validateLicenseKeyWithActivation(_ key: String, activationId: String) async throws -> Bool {
+-        var request = createRequest(endpoint: "/v1/customer-portal/license-keys/validate")
+-        
+-        let body: [String: Any] = [
+-            "key": key,
+-            "organization_id": organizationId,
+-            "activation_id": activationId
+-        ]
+-        
+-        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+-        
+-        let (data, httpResponse) = try await URLSession.shared.data(for: request)
+-        
+-        if let httpResponse = httpResponse as? HTTPURLResponse {
+-            if !(200...299).contains(httpResponse.statusCode) {
+-                let errorMsg = String(data: data, encoding: .utf8) ?? "Unknown error"
+-                logger.error("🔑 License validation with activation failed [HTTP \(httpResponse.statusCode)]: \(errorMsg, privacy: .public)")
+-                switch httpResponse.statusCode {
+-                case 404: throw LicenseError.keyNotFound
+-                default:  throw LicenseError.serverError(httpResponse.statusCode)
+-                }
+-            }
+-        }
+-
+-        // Log successful response
+-        let rawResponse = String(data: data, encoding: .utf8) ?? "Unable to decode response"
+-        let statusCode = (httpResponse as? HTTPURLResponse)?.statusCode ?? 0
+-        logger.notice("🔑 License validation with activation success [HTTP \(statusCode)]: \(rawResponse, privacy: .public)")
+-        
+-        let validationResponse = try JSONDecoder().decode(LicenseValidationResponse.self, from: data)
+-        
+-        return validationResponse.status == "granted"
+-    }
+-}
+-
+-enum LicenseError: Error {
+-    case keyNotFound             // 404 - key doesn't exist in this org
+-    case activationLimitReached  // 403 - device limit hit
+-    case serverError(Int)        // unexpected HTTP status
+-}
+diff --git a/VoiceInk/Services/SystemInfoService.swift b/VoiceInk/Services/SystemInfoService.swift
+index 72850c0..4d6bd16 100644
+--- a/VoiceInk/Services/SystemInfoService.swift
++++ b/VoiceInk/Services/SystemInfoService.swift
+@@ -204,16 +204,8 @@ class SystemInfoService {
+     }
+ 
+     private func getLicenseStatus() -> String {
+-        let licenseManager = LicenseManager.shared
+-
+-        // Check for existing license key and activation
+-        if licenseManager.licenseKey != nil {
+-            if licenseManager.activationId != nil || !UserDefaults.standard.bool(forKey: "VoiceInkLicenseRequiresActivation") {
+-                return "Licensed (Pro)"
+-            }
+-        }
+-
+-        return "Not Licensed"
++        // MyInk: лицензирование удалено — приложение всегда полнофункционально.
++        return "Licensed (MyInk)"
+     }
+ 
+     private func getCurrentLanguage() -> String {
+diff --git a/VoiceInk/Transcription/Engine/TranscriptionDelivery.swift b/VoiceInk/Transcription/Engine/TranscriptionDelivery.swift
+index a85cfb6..6f70973 100644
+--- a/VoiceInk/Transcription/Engine/TranscriptionDelivery.swift
++++ b/VoiceInk/Transcription/Engine/TranscriptionDelivery.swift
+@@ -168,14 +168,8 @@ final class TranscriptionDelivery {
+     }
+ 
+     private func deliverableText(from text: String) -> String {
+-        var textToDeliver = text
+-        if let restrictionMessage = LicenseViewModel().usageRestrictionMessage {
+-            textToDeliver = """
+-                \(restrictionMessage)
+-                \n\(textToDeliver)
+-                """
+-        }
+-
+-        return textToDeliver
++        // MyInk: возвращаем текст как есть. Раньше здесь в надиктованный текст
++        // подмешивалось сообщение об окончании триала — оно удалено.
++        return text
+     }
+ }
+diff --git a/VoiceInk/Views/Components/TrialMessageView.swift b/VoiceInk/Views/Components/TrialMessageView.swift
+deleted file mode 100644
+index 06dd656..0000000
+--- a/VoiceInk/Views/Components/TrialMessageView.swift
++++ /dev/null
+@@ -1,77 +0,0 @@
+-import SwiftUI
+-
+-struct TrialMessageView: View {
+-    let message: Text
+-    let type: MessageType
+-    var onAddLicenseKey: (() -> Void)? = nil
+-    
+-    enum MessageType {
+-        case licenseRequired
+-        case warning
+-        case expired
+-        case info
+-    }
+-    
+-    var body: some View {
+-        HStack(spacing: 12) {
+-            Image(systemName: icon)
+-                .font(.system(size: 20))
+-                .foregroundColor(iconColor)
+-            
+-            VStack(alignment: .leading, spacing: 4) {
+-                Text(title)
+-                    .font(.headline)
+-                message
+-                    .font(.subheadline)
+-                    .foregroundColor(.secondary)
+-            }
+-            
+-            Spacer()
+-            
+-            HStack(spacing: 12) {
+-                Button(action: {
+-                    onAddLicenseKey?()
+-                }) {
+-                    Text("Enter License")
+-                        .font(.system(size: 13, weight: .medium))
+-                }
+-                .buttonStyle(.bordered)
+-
+-                Button(action: {
+-                    if let url = URL(string: "https://tryvoiceink.com/buy") {
+-                        NSWorkspace.shared.open(url)
+-                    }
+-                }) {
+-                    Text("Buy License")
+-                        .font(.system(size: 13, weight: .medium))
+-                }
+-                .buttonStyle(.borderedProminent)
+-            }
+-        }
+-        .padding()
+-        .background(AppCardBackground(cornerRadius: 16))
+-    }
+-    
+-    private var icon: String {
+-        switch type {
+-        case .licenseRequired: return "checkmark.seal.fill"
+-        case .warning: return "exclamationmark.triangle.fill"
+-        case .expired: return "xmark.circle.fill"
+-        case .info: return "info.circle.fill"
+-        }
+-    }
+-    
+-    private var iconColor: Color {
+-        AppTheme.Text.secondary
+-    }
+-    
+-    private var title: LocalizedStringKey {
+-        switch type {
+-        case .licenseRequired: return "License Required"
+-        case .warning: return "Trial Ending Soon"
+-        case .expired: return "Trial Expired"
+-        case .info: return "Trial Active"
+-        }
+-    }
+-    
+-}
+diff --git a/VoiceInk/Views/ContentView.swift b/VoiceInk/Views/ContentView.swift
+index 7929378..c479b4c 100644
+--- a/VoiceInk/Views/ContentView.swift
++++ b/VoiceInk/Views/ContentView.swift
+@@ -10,7 +10,6 @@ enum ViewType: String, CaseIterable, Identifiable {
+     case audio = "Audio"
+     case dictionary = "Dictionary"
+     case settings = "Settings"
+-    case license = "VoiceInk Pro"
+ 
+     var id: String { rawValue }
+ }
+@@ -82,8 +81,6 @@ struct ContentView: View {
+             ModeView()
+         case .settings:
+             SettingsView()
+-        case .license:
+-            LicenseManagementView()
+         }
+     }
+ }
+diff --git a/VoiceInk/Views/Dashboard/DashboardContent.swift b/VoiceInk/Views/Dashboard/DashboardContent.swift
+index a46e1d3..e3268c8 100644
+--- a/VoiceInk/Views/Dashboard/DashboardContent.swift
++++ b/VoiceInk/Views/Dashboard/DashboardContent.swift
+@@ -85,8 +85,6 @@ private enum DashboardStatsLoader {
+ struct DashboardContent: View {
+     private let logger = Logger(subsystem: "com.prakashjoshipax.voiceink", category: "DashboardContent")
+     let modelContext: ModelContext
+-    let licenseState: LicenseViewModel.LicenseState
+-    let onAddLicenseKey: () -> Void
+ 
+     @State private var totalCount: Int = 0
+     @State private var totalWords: Int = 0
+@@ -98,13 +96,9 @@ struct DashboardContent: View {
+     @State private var isSystemInfoCopied = false
+ 
+     init(
+-        modelContext: ModelContext,
+-        licenseState: LicenseViewModel.LicenseState,
+-        onAddLicenseKey: @escaping () -> Void
++        modelContext: ModelContext
+     ) {
+         self.modelContext = modelContext
+-        self.licenseState = licenseState
+-        self.onAddLicenseKey = onAddLicenseKey
+ 
+         let cachedSummary = DashboardStatsCache.shared.currentSummary()
+         _totalCount = State(initialValue: cachedSummary?.totalCount ?? 0)
+@@ -129,8 +123,6 @@ struct DashboardContent: View {
+                 GeometryReader { geometry in
+                     ScrollView {
+                         VStack(spacing: 24) {
+-                            licenseStatusMessage
+-
+                             heroSection
+ 
+                             if !isAccessibilityEnabled {
+@@ -139,10 +131,7 @@ struct DashboardContent: View {
+ 
+                             voiceInkStatsSection
+ 
+-                            HStack(alignment: .top, spacing: 18) {
+-                                HelpAndResourcesSection()
+-                                DashboardPromotionsSection(licenseState: licenseState)
+-                            }
++                            HelpAndResourcesSection()
+ 
+                             Spacer(minLength: 20)
+ 
+@@ -229,8 +218,6 @@ struct DashboardContent: View {
+         GeometryReader { geometry in
+             ScrollView {
+                 VStack(spacing: 24) {
+-                    licenseStatusMessage
+-
+                     VStack(spacing: 20) {
+                         Image(systemName: "waveform")
+                             .font(.system(size: 56, weight: .semibold))
+@@ -255,32 +242,6 @@ struct DashboardContent: View {
+     
+     // MARK: - Sections
+ 
+-    @ViewBuilder
+-    private var licenseStatusMessage: some View {
+-        switch licenseState {
+-        case .unlicensed:
+-            TrialMessageView(
+-                message: Text("Activate a license to continue using VoiceInk."),
+-                type: .licenseRequired,
+-                onAddLicenseKey: onAddLicenseKey
+-            )
+-        case .trial(let daysRemaining):
+-            TrialMessageView(
+-                message: Text(String(localized: "You have \(daysRemaining) days left in your trial")),
+-                type: daysRemaining <= 2 ? .warning : .info,
+-                onAddLicenseKey: onAddLicenseKey
+-            )
+-        case .trialExpired:
+-            TrialMessageView(
+-                message: Text("Your trial has expired. Upgrade to continue using VoiceInk"),
+-                type: .expired,
+-                onAddLicenseKey: onAddLicenseKey
+-            )
+-        case .licensed:
+-            EmptyView()
+-        }
+-    }
+-    
+     private var heroSection: some View {
+         VStack(spacing: 10) {
+             HStack {
+diff --git a/VoiceInk/Views/Dashboard/DashboardPromotionsSection.swift b/VoiceInk/Views/Dashboard/DashboardPromotionsSection.swift
+deleted file mode 100644
+index 12ce952..0000000
+--- a/VoiceInk/Views/Dashboard/DashboardPromotionsSection.swift
++++ /dev/null
+@@ -1,172 +0,0 @@
+-import SwiftUI
+-import AppKit
+-
+-struct DashboardPromotionsSection: View {
+-    let licenseState: LicenseViewModel.LicenseState
+-    @State private var isAffiliatePromotionDismissed: Bool = UserDefaults.standard.affiliatePromotionDismissed
+-
+-    private var shouldShowUpgradePromotion: Bool {
+-        switch licenseState {
+-        case .unlicensed:
+-            return true
+-        case .trial(let daysRemaining):
+-            return daysRemaining <= 6
+-        case .trialExpired:
+-            return true
+-        case .licensed:
+-            return false
+-        }
+-    }
+-
+-    private var shouldShowAffiliatePromotion: Bool {
+-        if case .licensed = licenseState {
+-            return !isAffiliatePromotionDismissed
+-        }
+-        return false
+-    }
+-    
+-    private var shouldShowPromotions: Bool {
+-        shouldShowUpgradePromotion || shouldShowAffiliatePromotion
+-    }
+-    
+-    var body: some View {
+-        if shouldShowPromotions {
+-            HStack(alignment: .top, spacing: 18) {
+-                if shouldShowUpgradePromotion {
+-                    DashboardPromotionCard(
+-                        badge: "30% OFF",
+-                        title: "Unlock VoiceInk Pro For Less",
+-                        message: "Share VoiceInk on your socials, and instantly unlock a 30% discount on VoiceInk Pro.",
+-                        accentSymbol: "megaphone.fill",
+-                        glowColor: Color(red: 0.08, green: 0.48, blue: 0.85),
+-                        actionTitle: "Share & Unlock",
+-                        actionIcon: "arrow.up.right",
+-                        action: openSocialShare
+-                    )
+-                    .frame(maxWidth: .infinity)
+-                }
+-                
+-                if shouldShowAffiliatePromotion {
+-                    DashboardPromotionCard(
+-                        badge: "AFFILIATE 30%",
+-                        title: "Earn With The VoiceInk Affiliate Program",
+-                        message: "Share VoiceInk with friends or your audience and receive 30% on every referral that upgrades.",
+-                        accentSymbol: "link.badge.plus",
+-                        glowColor: Color(red: 0.08, green: 0.48, blue: 0.85),
+-                        actionTitle: "Explore Affiliate",
+-                        actionIcon: "arrow.up.right",
+-                        action: openAffiliateProgram,
+-                        onDismiss: dismissAffiliatePromotion
+-                    )
+-                    .frame(maxWidth: .infinity)
+-                }
+-            }
+-            .frame(maxWidth: .infinity, alignment: .leading)
+-        } else {
+-            EmptyView()
+-        }
+-    }
+-    
+-    private func openSocialShare() {
+-        if let url = URL(string: "https://tryvoiceink.com/social-share") {
+-            NSWorkspace.shared.open(url)
+-        }
+-    }
+-    
+-    private func openAffiliateProgram() {
+-        if let url = URL(string: "https://tryvoiceink.com/affiliate") {
+-            NSWorkspace.shared.open(url)
+-        }
+-    }
+-
+-    private func dismissAffiliatePromotion() {
+-        withAnimation(.easeInOut(duration: 0.3)) {
+-            isAffiliatePromotionDismissed = true
+-        }
+-        UserDefaults.standard.affiliatePromotionDismissed = true
+-    }
+-}
+-
+-private struct DashboardPromotionCard: View {
+-    let badge: LocalizedStringKey
+-    let title: LocalizedStringKey
+-    let message: LocalizedStringKey
+-    let accentSymbol: String
+-    let glowColor: Color
+-    let actionTitle: LocalizedStringKey
+-    let actionIcon: String
+-    let action: () -> Void
+-    var onDismiss: (() -> Void)? = nil
+-
+-    private static let defaultGradient: LinearGradient = LinearGradient(
+-        colors: [
+-            Color(red: 0.08, green: 0.48, blue: 0.85),
+-            Color(red: 0.05, green: 0.18, blue: 0.42)
+-        ],
+-        startPoint: .topLeading,
+-        endPoint: .bottomTrailing
+-    )
+-    
+-    var body: some View {
+-        ZStack(alignment: .topTrailing) {
+-            VStack(alignment: .leading, spacing: 14) {
+-                Text(badge)
+-                    .font(.system(size: 11, weight: .heavy))
+-                    .tracking(0.8)
+-                    .textCase(.uppercase)
+-                    .padding(.horizontal, 12)
+-                    .padding(.vertical, 6)
+-                    .background(.white.opacity(0.2))
+-                    .clipShape(Capsule())
+-                    .foregroundColor(.white)
+-
+-                Text(title)
+-                    .font(.system(size: 20, weight: .heavy, design: .rounded))
+-                    .foregroundColor(.white)
+-                    .fixedSize(horizontal: false, vertical: true)
+-
+-                Text(message)
+-                    .font(.system(size: 13, weight: .medium))
+-                    .foregroundColor(.white.opacity(0.85))
+-                    .fixedSize(horizontal: false, vertical: true)
+-
+-                Button(action: action) {
+-                    HStack(spacing: 6) {
+-                        Text(actionTitle)
+-                        Image(systemName: actionIcon)
+-                    }
+-                    .font(.system(size: 13, weight: .semibold))
+-                    .padding(.horizontal, 16)
+-                    .padding(.vertical, 9)
+-                    .background(.white.opacity(0.22))
+-                    .clipShape(Capsule())
+-                    .foregroundColor(.white)
+-                }
+-                .buttonStyle(.plain)
+-            }
+-            .padding(18)
+-            .frame(maxWidth: .infinity, alignment: .topLeading)
+-
+-            if let onDismiss = onDismiss {
+-                Button(action: onDismiss) {
+-                    Image(systemName: "xmark.circle.fill")
+-                        .font(.system(size: 18, weight: .medium))
+-                        .foregroundColor(.white.opacity(0.7))
+-                }
+-                .buttonStyle(.plain)
+-                .padding(12)
+-                .help("Dismiss this promotion")
+-            }
+-        }
+-        .background(
+-            RoundedRectangle(cornerRadius: 28, style: .continuous)
+-                .fill(Self.defaultGradient)
+-        )
+-        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+-        .overlay(
+-            RoundedRectangle(cornerRadius: 28, style: .continuous)
+-                .stroke(.white.opacity(0.08), lineWidth: 1)
+-        )
+-        .shadow(color: glowColor.opacity(0.15), radius: 12, x: 0, y: 8)
+-    }
+-}
+diff --git a/VoiceInk/Views/DashboardView.swift b/VoiceInk/Views/DashboardView.swift
+index 21b7a56..955c63d 100644
+--- a/VoiceInk/Views/DashboardView.swift
++++ b/VoiceInk/Views/DashboardView.swift
+@@ -5,21 +5,8 @@ import Charts
+ struct DashboardView: View {
+     @Environment(\.modelContext) private var modelContext
+     @EnvironmentObject private var recordingShortcutManager: RecordingShortcutManager
+-    @StateObject private var licenseViewModel = LicenseViewModel()
+-    
+-    var body: some View {
+-        DashboardContent(
+-            modelContext: modelContext,
+-            licenseState: licenseViewModel.licenseState,
+-            onAddLicenseKey: navigateToLicenseManagement
+-        )
+-    }
+ 
+-    private func navigateToLicenseManagement() {
+-        NotificationCenter.default.post(
+-            name: .navigateToDestination,
+-            object: nil,
+-            userInfo: ["destination": "VoiceInk Pro"]
+-        )
++    var body: some View {
++        DashboardContent(modelContext: modelContext)
+     }
+ }
+diff --git a/VoiceInk/Views/LicenseManagementView.swift b/VoiceInk/Views/LicenseManagementView.swift
+deleted file mode 100644
+index 350d659..0000000
+--- a/VoiceInk/Views/LicenseManagementView.swift
++++ /dev/null
+@@ -1,720 +0,0 @@
+-import SwiftUI
+-
+-struct LicenseManagementView: View {
+-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+-    @StateObject private var licenseViewModel = LicenseViewModel()
+-    @State private var showingDeactivateConfirmation = false
+-    @State private var didCopyLicenseKey = false
+-    @State private var isShowingReportPanel = false
+-
+-    private let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "Unknown"
+-    private let appBuild = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "Unknown"
+-    private let licenseTitleFont = Font.system(size: 28, weight: .semibold, design: .rounded)
+-    private let neutralIconColor = AppTheme.Text.secondary
+-
+-    private var reportPanelAnimation: Animation {
+-        reduceMotion ? .easeOut(duration: 0.12) : .smooth(duration: 0.32)
+-    }
+-
+-    private var reportPanelTransition: AnyTransition {
+-        reduceMotion ? .opacity : .move(edge: .bottom).combined(with: .opacity)
+-    }
+-
+-    var body: some View {
+-        ZStack(alignment: .bottom) {
+-            ScrollView {
+-                VStack(alignment: .leading, spacing: 14) {
+-                    if isLicensed {
+-                        activeContent
+-                    } else {
+-                        inactiveContent
+-                    }
+-                }
+-                .padding(.horizontal, 24)
+-                .padding(.top, 18)
+-                .padding(.bottom, 28)
+-                .frame(maxWidth: .infinity, alignment: .topLeading)
+-            }
+-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+-
+-            if isShowingReportPanel {
+-                bottomReportDismissLayer
+-                    .zIndex(1)
+-
+-                reportPanelSurface
+-                    .transition(reportPanelTransition)
+-                    .zIndex(2)
+-            }
+-        }
+-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+-        .frame(minWidth: 600, minHeight: 500)
+-        .confirmationDialog(
+-            "Deactivate License?",
+-            isPresented: $showingDeactivateConfirmation
+-        ) {
+-            Button("Deactivate License", role: .destructive) {
+-                licenseViewModel.removeLicense()
+-            }
+-            Button("Cancel", role: .cancel) { }
+-        } message: {
+-            Text("This removes the license from this Mac. You can activate it again later.")
+-        }
+-    }
+-
+-    private var bottomReportDismissLayer: some View {
+-        Color.clear
+-            .ignoresSafeArea()
+-            .contentShape(Rectangle())
+-            .onTapGesture(perform: dismissReportPanel)
+-    }
+-
+-    private var reportPanelSurface: some View {
+-        ReportFeedbackBottomPanel(
+-            onClose: dismissReportPanel,
+-            onEmail: {
+-                EmailSupport.openSupportEmail()
+-                dismissReportPanel()
+-            },
+-            onDiscord: {
+-                openURL("https://discord.gg/xryDy57nYD")
+-                dismissReportPanel()
+-            }
+-        )
+-        .onExitCommand(perform: dismissReportPanel)
+-    }
+-
+-    private func showReportPanel() {
+-        withAnimation(reportPanelAnimation) {
+-            isShowingReportPanel = true
+-        }
+-    }
+-
+-    private func dismissReportPanel() {
+-        withAnimation(reportPanelAnimation) {
+-            isShowingReportPanel = false
+-        }
+-    }
+-
+-    private var isLicensed: Bool {
+-        if case .licensed = licenseViewModel.licenseState {
+-            return true
+-        }
+-
+-        return false
+-    }
+-
+-    private var inactiveContent: some View {
+-        VStack(spacing: 14) {
+-            purchasePanel
+-            activationPanel
+-            resourceDock
+-        }
+-        .frame(maxWidth: .infinity, alignment: .topLeading)
+-    }
+-
+-    private var activeContent: some View {
+-        VStack(spacing: 14) {
+-            activeLicenseCard
+-            activeResourceDock
+-        }
+-        .frame(maxWidth: .infinity, alignment: .topLeading)
+-    }
+-
+-    private var purchasePanel: some View {
+-        VStack(alignment: .leading, spacing: 18) {
+-            HStack(alignment: .center, spacing: 18) {
+-                LicenseProMark()
+-
+-                VStack(alignment: .leading, spacing: 5) {
+-                    Text("VoiceInk Pro")
+-                        .font(licenseTitleFont)
+-
+-                    Text(trialSummary)
+-                        .font(.subheadline)
+-                        .foregroundStyle(.secondary)
+-                }
+-
+-                Spacer()
+-            }
+-
+-            HStack(spacing: 10) {
+-                BenefitPill(title: "Lifetime access", systemImage: "infinity", tint: neutralIconColor)
+-                BenefitPill(title: "Free updates", systemImage: "arrow.down.circle.fill", tint: neutralIconColor)
+-                BenefitPill(title: "Priority support", systemImage: "bubble.left.and.bubble.right.fill", tint: neutralIconColor)
+-            }
+-
+-            LicenseActionButton(
+-                title: "Buy License",
+-                systemImage: "checkmark.seal.fill",
+-                iconColor: neutralIconColor,
+-                fillsWidth: true
+-            ) {
+-                licenseViewModel.openPurchaseLink()
+-            }
+-        }
+-        .padding(22)
+-        .frame(maxWidth: .infinity, alignment: .leading)
+-        .background(AppMaterialCardBackground(cornerRadius: 14))
+-    }
+-
+-    private var activationPanel: some View {
+-        VStack(alignment: .leading, spacing: 14) {
+-            Text("Have a license key?")
+-                .font(.headline)
+-
+-            HStack(spacing: 10) {
+-                TextField("License key", text: $licenseViewModel.licenseKey)
+-                    .textFieldStyle(.roundedBorder)
+-                    .font(.system(.body, design: .monospaced))
+-                    .textCase(.uppercase)
+-
+-                LicenseActionButton(
+-                    title: "Activate",
+-                    systemImage: "key.fill",
+-                    iconColor: neutralIconColor,
+-                    fixedWidth: 112,
+-                    isLoading: licenseViewModel.isValidating,
+-                    loadingTitle: "Activating"
+-                ) {
+-                    Task { await licenseViewModel.validateLicense() }
+-                }
+-                .disabled(licenseViewModel.isValidating)
+-            }
+-
+-            if let message = licenseViewModel.validationMessage {
+-                ValidationMessage(
+-                    message: message,
+-                    isSuccess: licenseViewModel.validationSuccess
+-                )
+-            }
+-        }
+-        .padding(18)
+-        .background(AppMaterialCardBackground(cornerRadius: 14))
+-    }
+-
+-    private var activeLicenseCard: some View {
+-        LicenseActiveSummaryCard(
+-            title: "VoiceInk Pro",
+-            subtitle: String(format: String(localized: "Version %@ (%@)"), appVersion, appBuild),
+-            licenseKey: licenseViewModel.licenseKey,
+-            didCopyLicenseKey: didCopyLicenseKey,
+-            onCopyLicenseKey: copyLicenseKey
+-        ) {
+-            HStack(spacing: 10) {
+-                ResourceButton(title: "Manage License", systemImage: "person.crop.circle.badge.checkmark", tint: neutralIconColor) {
+-                    openLicensePortal()
+-                }
+-
+-                ResourceButton(
+-                    title: "Deactivate",
+-                    systemImage: "xmark.circle.fill",
+-                    tint: neutralIconColor
+-                ) {
+-                    showingDeactivateConfirmation = true
+-                }
+-            }
+-        }
+-    }
+-
+-    private var resourceDock: some View {
+-        HStack(spacing: 10) {
+-            ResourceButton(title: "Lost Key?", systemImage: "key.fill", tint: neutralIconColor) {
+-                openLicensePortal()
+-            }
+-
+-            ResourceButton(title: "Report or Feedback", systemImage: "exclamationmark.bubble.fill", tint: neutralIconColor, action: showReportPanel)
+-
+-            ResourceButton(title: "Docs", systemImage: "book.fill", tint: neutralIconColor) {
+-                openURL("https://tryvoiceink.com/docs")
+-            }
+-        }
+-    }
+-
+-    private var activeResourceDock: some View {
+-        HStack(spacing: 10) {
+-            ResourceButton(title: "Changelog", systemImage: "list.bullet.clipboard.fill", tint: neutralIconColor) {
+-                openURL("https://github.com/Beingpax/VoiceInk/releases")
+-            }
+-
+-            ResourceButton(title: "Report or Feedback", systemImage: "exclamationmark.bubble.fill", tint: neutralIconColor, action: showReportPanel)
+-
+-            ResourceButton(title: "Docs", systemImage: "book.fill", tint: neutralIconColor) {
+-                openURL("https://tryvoiceink.com/docs")
+-            }
+-        }
+-    }
+-
+-    private var trialSummary: String {
+-        switch licenseViewModel.licenseState {
+-        case .unlicensed:
+-            return String(localized: "License required")
+-        case .licensed:
+-            return String(localized: "Licensed")
+-        case .trial(let daysRemaining):
+-            return String(localized: "\(daysRemaining) days left in trial")
+-        case .trialExpired:
+-            return String(localized: "Trial ended")
+-        }
+-    }
+-
+-    private func copyLicenseKey() {
+-        let key = licenseViewModel.licenseKey.trimmingCharacters(in: .whitespacesAndNewlines)
+-        guard !key.isEmpty else { return }
+-
+-        NSPasteboard.general.clearContents()
+-        NSPasteboard.general.setString(key, forType: .string)
+-
+-        withAnimation(.snappy(duration: 0.22)) {
+-            didCopyLicenseKey = true
+-        }
+-
+-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.3) {
+-            withAnimation(.snappy(duration: 0.22)) {
+-                didCopyLicenseKey = false
+-            }
+-        }
+-    }
+-
+-    private func openLicensePortal() {
+-        openURL("https://polar.sh/beingpax/portal/request")
+-    }
+-
+-    private func openURL(_ urlString: String) {
+-        if let url = URL(string: urlString) {
+-            NSWorkspace.shared.open(url)
+-        }
+-    }
+-}
+-
+-struct LicenseActiveSummaryCard<Actions: View>: View {
+-    let title: String
+-    let subtitle: String
+-    let licenseKey: String
+-    let didCopyLicenseKey: Bool
+-    let onCopyLicenseKey: () -> Void
+-    let actions: () -> Actions
+-    let showsActions: Bool
+-
+-    init(
+-        title: String,
+-        subtitle: String,
+-        licenseKey: String,
+-        didCopyLicenseKey: Bool,
+-        onCopyLicenseKey: @escaping () -> Void,
+-        @ViewBuilder actions: @escaping () -> Actions
+-    ) {
+-        self.title = title
+-        self.subtitle = subtitle
+-        self.licenseKey = licenseKey
+-        self.didCopyLicenseKey = didCopyLicenseKey
+-        self.onCopyLicenseKey = onCopyLicenseKey
+-        self.actions = actions
+-        self.showsActions = true
+-    }
+-
+-    init(
+-        title: String,
+-        subtitle: String,
+-        licenseKey: String,
+-        didCopyLicenseKey: Bool,
+-        onCopyLicenseKey: @escaping () -> Void
+-    ) where Actions == EmptyView {
+-        self.title = title
+-        self.subtitle = subtitle
+-        self.licenseKey = licenseKey
+-        self.didCopyLicenseKey = didCopyLicenseKey
+-        self.onCopyLicenseKey = onCopyLicenseKey
+-        self.actions = { EmptyView() }
+-        self.showsActions = false
+-    }
+-
+-    var body: some View {
+-        VStack(alignment: .leading, spacing: 20) {
+-            HStack(alignment: .top, spacing: 18) {
+-                LicenseProMark()
+-
+-                VStack(alignment: .leading, spacing: 6) {
+-                    Text(title)
+-                        .font(.system(size: 28, weight: .semibold, design: .rounded))
+-
+-                    Text(subtitle)
+-                        .font(.subheadline)
+-                        .foregroundStyle(.secondary)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                }
+-
+-                Spacer()
+-            }
+-
+-            Divider()
+-
+-            licenseKeyControl
+-
+-            if showsActions {
+-                Divider()
+-
+-                actions()
+-            }
+-        }
+-        .padding(22)
+-        .frame(maxWidth: .infinity, alignment: .leading)
+-        .background(AppMaterialCardBackground(cornerRadius: 14))
+-    }
+-
+-    private var licenseKeyControl: some View {
+-        HStack(spacing: 10) {
+-            Text("License Key")
+-                .font(.caption)
+-                .fontWeight(.semibold)
+-                .foregroundStyle(.secondary)
+-                .textCase(.uppercase)
+-                .frame(width: 82, alignment: .leading)
+-
+-            Button(action: onCopyLicenseKey) {
+-                HStack(spacing: 10) {
+-                    Text(maskedLicenseKey)
+-                        .font(.system(size: 18, weight: .medium, design: .monospaced))
+-                        .lineLimit(1)
+-                        .minimumScaleFactor(0.74)
+-                        .foregroundStyle(.primary)
+-
+-                    Spacer(minLength: 10)
+-
+-                    if didCopyLicenseKey {
+-                        CopiedStatePill()
+-                            .transition(.move(edge: .trailing).combined(with: .opacity))
+-                    }
+-                }
+-                .padding(.horizontal, 14)
+-                .frame(height: 42)
+-                .frame(maxWidth: .infinity, alignment: .leading)
+-                .background(didCopyLicenseKey ? AppTheme.Surface.controlActive : AppTheme.Surface.control)
+-                .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+-                .overlay {
+-                    RoundedRectangle(cornerRadius: 8, style: .continuous)
+-                        .stroke(
+-                            didCopyLicenseKey ? AppTheme.Border.control : AppTheme.Border.subtle,
+-                            lineWidth: 1
+-                        )
+-                }
+-                .scaleEffect(didCopyLicenseKey ? 0.998 : 1)
+-                .animation(.smooth(duration: 0.18), value: didCopyLicenseKey)
+-            }
+-            .buttonStyle(.plain)
+-            .help(didCopyLicenseKey ? "Copied" : "Copy License Key")
+-        }
+-    }
+-
+-    private var maskedLicenseKey: String {
+-        let key = licenseKey.trimmingCharacters(in: .whitespacesAndNewlines)
+-
+-        guard !key.isEmpty else {
+-            return "•••• •••• •••• ••••"
+-        }
+-
+-        return "•••• •••• •••• \(key.suffix(4))"
+-    }
+-}
+-
+-struct LicenseProMark: View {
+-    var body: some View {
+-        ZStack {
+-            RoundedRectangle(cornerRadius: 10, style: .continuous)
+-                .fill(AppTheme.Surface.control)
+-                .frame(width: 92, height: 62)
+-                .rotationEffect(.degrees(-9))
+-                .overlay(
+-                    RoundedRectangle(cornerRadius: 10, style: .continuous)
+-                        .stroke(AppTheme.Border.subtle, lineWidth: 1)
+-                        .rotationEffect(.degrees(-9))
+-                )
+-
+-            RoundedRectangle(cornerRadius: 10, style: .continuous)
+-                .fill(AppTheme.Surface.materialCard)
+-                .frame(width: 92, height: 62)
+-                .rotationEffect(.degrees(8))
+-                .overlay(
+-                    VStack(alignment: .leading, spacing: 6) {
+-                        Text("PRO")
+-                            .font(.caption)
+-                            .fontWeight(.semibold)
+-                        RoundedRectangle(cornerRadius: 2)
+-                            .fill(AppTheme.Border.control)
+-                            .frame(width: 48, height: 4)
+-                        RoundedRectangle(cornerRadius: 2)
+-                            .fill(AppTheme.Border.subtle)
+-                            .frame(width: 34, height: 4)
+-                    }
+-                    .padding(10)
+-                    .rotationEffect(.degrees(8))
+-                )
+-                .overlay(
+-                    RoundedRectangle(cornerRadius: 10, style: .continuous)
+-                        .stroke(AppTheme.Border.card, lineWidth: 1)
+-                        .rotationEffect(.degrees(8))
+-                )
+-        }
+-        .frame(width: 120, height: 86)
+-    }
+-}
+-
+-private struct ReportFeedbackBottomPanel: View {
+-    let onClose: () -> Void
+-    let onEmail: () -> Void
+-    let onDiscord: () -> Void
+-
+-    var body: some View {
+-        ZStack(alignment: .topTrailing) {
+-            VStack(spacing: 20) {
+-                VStack(spacing: 18) {
+-                    Text("Thank you for using VoiceInk")
+-                        .font(.system(size: 24, weight: .semibold, design: .rounded))
+-                        .multilineTextAlignment(.center)
+-                        .fixedSize(horizontal: false, vertical: true)
+-
+-                    Text("Have feedback, a bug report, or something that feels off? Send a note with system information by email, or join Discord for community discussion. Every report helps make VoiceInk more reliable and easier to use.")
+-                        .font(.callout)
+-                        .foregroundStyle(.secondary)
+-                        .multilineTextAlignment(.center)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                        .frame(maxWidth: 540)
+-                }
+-
+-                Text("REACH OUT")
+-                    .font(.caption)
+-                    .fontWeight(.semibold)
+-                    .foregroundStyle(.secondary)
+-                    .tracking(0.6)
+-
+-                HStack(spacing: 10) {
+-                    ReportPanelButton(
+-                        title: "Email Support",
+-                        systemImage: "envelope.fill",
+-                        iconColor: AppTheme.Text.secondary,
+-                        action: onEmail
+-                    )
+-
+-                    ReportPanelButton(
+-                        title: "Join Discord",
+-                        systemImage: "bubble.left.and.bubble.right.fill",
+-                        iconColor: AppTheme.Text.secondary,
+-                        action: onDiscord
+-                    )
+-                }
+-                .frame(maxWidth: 380)
+-            }
+-            .padding(.horizontal, 24)
+-            .padding(.top, 28)
+-            .padding(.bottom, 26)
+-            .frame(maxWidth: .infinity)
+-
+-            Button(action: onClose) {
+-                Image(systemName: "xmark")
+-                    .font(.system(size: 11, weight: .semibold))
+-                    .foregroundStyle(.secondary)
+-                    .frame(width: 28, height: 28)
+-                    .contentShape(Circle())
+-            }
+-            .buttonStyle(.plain)
+-            .help("Close")
+-            .padding(.top, 10)
+-            .padding(.trailing, 16)
+-        }
+-        .frame(maxWidth: .infinity)
+-        .background(SidePanelBackground())
+-        .overlay(Rectangle().fill(AppTheme.Border.tint).frame(height: 1), alignment: .top)
+-        .ignoresSafeArea(.container, edges: .bottom)
+-    }
+-}
+-
+-private struct ReportPanelButton: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    let iconColor: Color
+-    let action: () -> Void
+-
+-    var body: some View {
+-        LicenseActionButton(
+-            title: title,
+-            systemImage: systemImage,
+-            iconColor: iconColor,
+-            fillsWidth: true,
+-            action: action
+-        )
+-    }
+-}
+-
+-private struct BenefitPill: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    let tint: Color
+-
+-    var body: some View {
+-        HStack(spacing: 7) {
+-            Image(systemName: systemImage)
+-                .font(.system(size: 13, weight: .semibold))
+-                .foregroundStyle(tint)
+-
+-            Text(title)
+-                .font(.system(size: 13, weight: .medium))
+-                .foregroundStyle(.primary)
+-                .lineLimit(1)
+-                .minimumScaleFactor(0.84)
+-        }
+-        .padding(.horizontal, 12)
+-        .frame(height: 34)
+-        .frame(maxWidth: .infinity)
+-        .background(
+-            RoundedRectangle(cornerRadius: 8, style: .continuous)
+-                .fill(AppTheme.Surface.control)
+-        )
+-        .overlay {
+-            RoundedRectangle(cornerRadius: 8, style: .continuous)
+-                .stroke(AppTheme.Border.subtle, lineWidth: 1)
+-        }
+-    }
+-}
+-
+-private struct CopiedStatePill: View {
+-    var body: some View {
+-        HStack(spacing: 5) {
+-            Image(systemName: "checkmark")
+-                .font(.system(size: 11, weight: .semibold))
+-
+-            Text("Copied")
+-                .font(.system(size: 11, weight: .medium))
+-        }
+-        .foregroundStyle(.secondary)
+-        .padding(.horizontal, 8)
+-        .padding(.vertical, 4)
+-        .background(Capsule().fill(AppTheme.Surface.subtle))
+-        .overlay {
+-            Capsule()
+-                .stroke(AppTheme.Border.subtle, lineWidth: 1)
+-        }
+-    }
+-}
+-
+-private struct ResourceButton: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    var tint: Color = AppTheme.Text.secondary
+-    var foreground: Color = .primary
+-    let action: () -> Void
+-
+-    var body: some View {
+-        LicenseActionButton(
+-            title: title,
+-            systemImage: systemImage,
+-            iconColor: tint,
+-            textColor: foreground,
+-            fillsWidth: true,
+-            action: action
+-        )
+-    }
+-}
+-
+-private struct LicenseActionButton: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    let iconColor: Color
+-    var textColor: Color = .primary
+-    var fixedWidth: CGFloat?
+-    var fillsWidth = false
+-    var isLoading = false
+-    var loadingTitle: LocalizedStringKey = "Loading"
+-    let action: () -> Void
+-
+-    var body: some View {
+-        Button(action: action) {
+-            label
+-                .frame(width: fixedWidth)
+-                .frame(maxWidth: fillsWidth ? .infinity : nil)
+-        }
+-        .buttonStyle(LicenseActionButtonStyle())
+-    }
+-
+-    @ViewBuilder
+-    private var label: some View {
+-        if isLoading {
+-            ActivatingLicenseLabel(title: loadingTitle)
+-        } else {
+-            LicenseActionLabel(
+-                title: title,
+-                systemImage: systemImage,
+-                iconColor: iconColor,
+-                textColor: textColor
+-            )
+-        }
+-    }
+-}
+-
+-private struct LicenseActionButtonStyle: ButtonStyle {
+-    @Environment(\.isEnabled) private var isEnabled
+-
+-    func makeBody(configuration: Configuration) -> some View {
+-        configuration.label
+-            .padding(.horizontal, 14)
+-            .frame(height: 34)
+-            .background(
+-                Capsule()
+-                    .fill(configuration.isPressed ? AppTheme.Surface.controlActive : AppTheme.Surface.subtle)
+-            )
+-            .overlay {
+-                Capsule()
+-                    .stroke(AppTheme.Border.subtle, lineWidth: 1)
+-            }
+-            .opacity(isEnabled ? 1 : 0.55)
+-            .scaleEffect(configuration.isPressed ? 0.99 : 1)
+-    }
+-}
+-
+-private struct LicenseActionLabel: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    let iconColor: Color
+-    var textColor: Color = .primary
+-
+-    var body: some View {
+-        HStack(spacing: 7) {
+-            Image(systemName: systemImage)
+-                .font(.system(size: 13, weight: .semibold))
+-                .foregroundStyle(iconColor)
+-
+-            Text(title)
+-                .font(.system(size: 13, weight: .medium))
+-                .foregroundStyle(textColor)
+-        }
+-    }
+-}
+-
+-private struct ActivatingLicenseLabel: View {
+-    var title: LocalizedStringKey = "Activating"
+-
+-    var body: some View {
+-        HStack(spacing: 7) {
+-            ProgressView()
+-                .controlSize(.small)
+-
+-            Text(title)
+-                .font(.system(size: 13, weight: .medium))
+-                .foregroundStyle(.primary)
+-        }
+-    }
+-}
+-
+-private struct ValidationMessage: View {
+-    let message: String
+-    let isSuccess: Bool
+-
+-    var body: some View {
+-        Label {
+-            Text(message)
+-                .font(.callout)
+-                .fixedSize(horizontal: false, vertical: true)
+-        } icon: {
+-            Image(systemName: isSuccess ? "checkmark.circle.fill" : "exclamationmark.triangle.fill")
+-        }
+-        .foregroundStyle(isSuccess ? AppTheme.Status.positive : AppTheme.Status.error)
+-    }
+-}
+diff --git a/VoiceInk/Views/LicenseView.swift b/VoiceInk/Views/LicenseView.swift
+deleted file mode 100644
+index 4177e79..0000000
+--- a/VoiceInk/Views/LicenseView.swift
++++ /dev/null
+@@ -1,55 +0,0 @@
+-import SwiftUI
+-
+-struct LicenseView: View {
+-    @StateObject private var licenseViewModel = LicenseViewModel()
+-    
+-    var body: some View {
+-        VStack(spacing: 15) {
+-            Text("License Management")
+-                .font(.headline)
+-            
+-            if case .licensed = licenseViewModel.licenseState {
+-                VStack(spacing: 10) {
+-                    Text("Premium Features Activated")
+-                        .foregroundColor(AppTheme.Status.positive)
+-                    
+-                    Button(role: .destructive, action: {
+-                        licenseViewModel.removeLicense()
+-                    }) {
+-                        Text("Remove License")
+-                    }
+-                }
+-            } else {
+-                TextField("Enter License Key", text: $licenseViewModel.licenseKey)
+-                    .textFieldStyle(RoundedBorderTextFieldStyle())
+-                    .frame(maxWidth: 300)
+-                
+-                Button(action: {
+-                    Task {
+-                        await licenseViewModel.validateLicense()
+-                    }
+-                }) {
+-                    if licenseViewModel.isValidating {
+-                        ProgressView()
+-                    } else {
+-                        Text("Activate License")
+-                    }
+-                }
+-                .disabled(licenseViewModel.isValidating)
+-            }
+-            
+-            if let message = licenseViewModel.validationMessage {
+-                Text(message)
+-                    .foregroundColor(licenseViewModel.licenseState == .licensed ? AppTheme.Status.positive : AppTheme.Status.error)
+-                    .font(.caption)
+-            }
+-        }
+-        .padding()
+-    }
+-}
+-
+-struct LicenseView_Previews: PreviewProvider {
+-    static var previews: some View {
+-        LicenseView()
+-    }
+-}
+diff --git a/VoiceInk/Views/Onboarding/OnboardingLicenseCards.swift b/VoiceInk/Views/Onboarding/OnboardingLicenseCards.swift
+deleted file mode 100644
+index 7ac1879..0000000
+--- a/VoiceInk/Views/Onboarding/OnboardingLicenseCards.swift
++++ /dev/null
+@@ -1,249 +0,0 @@
+-import AppKit
+-import SwiftUI
+-
+-struct OnboardingLicenseSetupCard: View {
+-    @ObservedObject var licenseViewModel: LicenseViewModel
+-
+-    let onPurchase: () -> Void
+-    let onStartTrial: () -> Void
+-    let onActivate: () -> Void
+-
+-    private var canActivateLicense: Bool {
+-        !licenseViewModel.licenseKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty &&
+-            !licenseViewModel.isValidating
+-    }
+-
+-    var body: some View {
+-        VStack(spacing: 16) {
+-            activationPanel
+-            licenseActions
+-        }
+-        .frame(maxWidth: .infinity)
+-    }
+-
+-    private var activationPanel: some View {
+-        VStack(alignment: .leading, spacing: 10) {
+-            HStack(spacing: 10) {
+-                TextField("License key", text: $licenseViewModel.licenseKey)
+-                    .textFieldStyle(.plain)
+-                    .font(.system(size: 13, weight: .medium, design: .monospaced))
+-                    .textCase(.uppercase)
+-                    .padding(.horizontal, 14)
+-                    .frame(height: 44)
+-                    .background(
+-                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+-                            .fill(AppTheme.Surface.control.opacity(0.86))
+-                    )
+-                    .overlay(
+-                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+-                            .stroke(AppTheme.Border.control.opacity(0.42), lineWidth: 1)
+-                    )
+-                    .onSubmit {
+-                        if canActivateLicense {
+-                            onActivate()
+-                        }
+-                    }
+-                    .frame(maxWidth: .infinity)
+-
+-                OnboardingLicensePrimaryButton(
+-                    title: "Activate",
+-                    systemImage: "key.fill",
+-                    isLoading: licenseViewModel.isValidating,
+-                    isEnabled: canActivateLicense,
+-                    action: onActivate
+-                )
+-                .frame(width: 118)
+-            }
+-
+-            if let message = licenseViewModel.validationMessage {
+-                OnboardingLicenseStatusMessage(
+-                    message: message,
+-                    isSuccess: licenseViewModel.validationSuccess
+-                )
+-            }
+-        }
+-    }
+-
+-    private var licenseActions: some View {
+-        HStack(spacing: 12) {
+-            OnboardingLicenseActionRow(
+-                title: "Purchase License",
+-                subtitle: "Lifetime access.",
+-                systemImage: "cart.fill",
+-                isEnabled: true,
+-                action: onPurchase
+-            )
+-
+-            OnboardingLicenseActionRow(
+-                title: "Start 7-day Trial",
+-                subtitle: "Use VoiceInk now.",
+-                systemImage: "calendar",
+-                isEnabled: true,
+-                action: onStartTrial
+-            )
+-        }
+-    }
+-}
+-
+-struct OnboardingVerifiedLicenseCard: View {
+-    let licenseKey: String
+-
+-    @State private var didCopyLicenseKey = false
+-
+-    var body: some View {
+-        LicenseActiveSummaryCard(
+-            title: "VoiceInk Pro",
+-            subtitle: String(localized: "License active on this Mac."),
+-            licenseKey: licenseKey,
+-            didCopyLicenseKey: didCopyLicenseKey,
+-            onCopyLicenseKey: copyLicenseKey
+-        )
+-    }
+-
+-    private func copyLicenseKey() {
+-        let key = licenseKey.trimmingCharacters(in: .whitespacesAndNewlines)
+-        guard !key.isEmpty else { return }
+-
+-        NSPasteboard.general.clearContents()
+-        NSPasteboard.general.setString(key, forType: .string)
+-
+-        withAnimation(.snappy(duration: 0.22)) {
+-            didCopyLicenseKey = true
+-        }
+-
+-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.3) {
+-            withAnimation(.snappy(duration: 0.22)) {
+-                didCopyLicenseKey = false
+-            }
+-        }
+-    }
+-}
+-
+-private struct OnboardingLicenseActionRow: View {
+-    let title: String
+-    let subtitle: String
+-    let systemImage: String
+-    let isEnabled: Bool
+-    let action: () -> Void
+-
+-    var body: some View {
+-        Button(action: action) {
+-            HStack(alignment: .center, spacing: 12) {
+-                ZStack {
+-                    RoundedRectangle(cornerRadius: 9, style: .continuous)
+-                        .fill(iconBackground)
+-
+-                    Image(systemName: systemImage)
+-                        .font(.system(size: 16, weight: .semibold))
+-                        .foregroundColor(iconForeground)
+-                }
+-                .frame(width: 34, height: 34)
+-
+-                VStack(alignment: .leading, spacing: 4) {
+-                    Text(LocalizedStringKey(title))
+-                        .font(.system(size: 13, weight: .semibold))
+-                        .foregroundColor(AppTheme.Text.primary)
+-                        .lineLimit(1)
+-                        .minimumScaleFactor(0.88)
+-
+-                    Text(LocalizedStringKey(subtitle))
+-                        .font(.system(size: 11))
+-                        .foregroundColor(AppTheme.Text.muted)
+-                        .lineLimit(2)
+-                        .fixedSize(horizontal: false, vertical: true)
+-                }
+-                .frame(maxWidth: .infinity, alignment: .leading)
+-
+-                Image(systemName: "chevron.right")
+-                    .font(.system(size: 10, weight: .bold))
+-                    .foregroundColor(AppTheme.Text.disabled)
+-                    .frame(width: 24, height: 24)
+-                    .background(
+-                        Circle()
+-                            .fill(AppTheme.Surface.subtle)
+-                    )
+-            }
+-            .padding(.horizontal, 14)
+-            .padding(.vertical, 12)
+-            .frame(maxWidth: .infinity, minHeight: 62, alignment: .leading)
+-            .background(tileBackground)
+-            .opacity(isEnabled ? 1 : 0.58)
+-            .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+-        }
+-        .buttonStyle(.plain)
+-        .disabled(!isEnabled)
+-    }
+-
+-    @ViewBuilder
+-    private var tileBackground: some View {
+-        RoundedRectangle(cornerRadius: 16, style: .continuous)
+-            .fill(AppTheme.Surface.control.opacity(0.76))
+-            .overlay(
+-                RoundedRectangle(cornerRadius: 16, style: .continuous)
+-                    .stroke(AppTheme.Border.subtle, lineWidth: 1)
+-            )
+-    }
+-
+-    private var iconBackground: Color {
+-        AppTheme.Surface.controlActive.opacity(0.72)
+-    }
+-
+-    private var iconForeground: Color {
+-        AppTheme.Text.muted
+-    }
+-}
+-
+-private struct OnboardingLicensePrimaryButton: View {
+-    let title: LocalizedStringKey
+-    let systemImage: String
+-    let isLoading: Bool
+-    let isEnabled: Bool
+-    let action: () -> Void
+-
+-    var body: some View {
+-        Button(action: action) {
+-            HStack(spacing: 7) {
+-                if isLoading {
+-                    ProgressView()
+-                        .controlSize(.small)
+-                } else {
+-                    Image(systemName: systemImage)
+-                        .font(.system(size: 12, weight: .semibold))
+-                }
+-
+-                Text(isLoading ? LocalizedStringKey("Activating") : title)
+-                    .font(.system(size: 13, weight: .semibold))
+-            }
+-            .foregroundColor(isEnabled ? AppTheme.Text.primary : AppTheme.Text.disabled)
+-            .frame(maxWidth: .infinity)
+-            .frame(height: 44)
+-            .background(
+-                RoundedRectangle(cornerRadius: 12, style: .continuous)
+-                    .fill(isEnabled ? AppTheme.Surface.controlActive.opacity(0.88) : AppTheme.Surface.control.opacity(0.64))
+-            )
+-            .overlay(
+-                RoundedRectangle(cornerRadius: 12, style: .continuous)
+-                    .stroke(isEnabled ? AppTheme.Border.control.opacity(0.48) : AppTheme.Border.subtle, lineWidth: 1)
+-            )
+-        }
+-        .buttonStyle(.plain)
+-        .disabled(!isEnabled)
+-    }
+-}
+-
+-private struct OnboardingLicenseStatusMessage: View {
+-    let message: String
+-    let isSuccess: Bool
+-
+-    var body: some View {
+-        Label {
+-            Text(message)
+-                .font(.system(size: 12, weight: .medium))
+-                .fixedSize(horizontal: false, vertical: true)
+-        } icon: {
+-            Image(systemName: isSuccess ? "checkmark.circle.fill" : "exclamationmark.triangle.fill")
+-                .font(.system(size: 12, weight: .semibold))
+-        }
+-        .foregroundColor(isSuccess ? AppTheme.Status.positive : AppTheme.Status.error)
+-    }
+-}
+diff --git a/VoiceInk/Views/Onboarding/OnboardingLicenseScreen.swift b/VoiceInk/Views/Onboarding/OnboardingLicenseScreen.swift
+deleted file mode 100644
+index ef8da69..0000000
+--- a/VoiceInk/Views/Onboarding/OnboardingLicenseScreen.swift
++++ /dev/null
+@@ -1,62 +0,0 @@
+-import SwiftUI
+-
+-struct OnboardingLicenseScreen: View {
+-    @ObservedObject var licenseViewModel: LicenseViewModel
+-
+-    let onBack: () -> Void
+-    let onPurchase: () -> Void
+-    let onStartTrial: () -> Void
+-    let onActivate: () -> Void
+-    let onFinish: () -> Void
+-
+-    var body: some View {
+-        if case .licensed = licenseViewModel.licenseState {
+-            verificationSuccessScreen
+-        } else {
+-            setupScreen
+-        }
+-    }
+-
+-    private var setupScreen: some View {
+-        OnboardingStepScreen(
+-            stage: .license,
+-            contentMaxWidth: 620
+-        ) {
+-            OnboardingLicenseSetupCard(
+-                licenseViewModel: licenseViewModel,
+-                onPurchase: onPurchase,
+-                onStartTrial: onStartTrial,
+-                onActivate: onActivate
+-            )
+-        } bottomBar: {
+-            OnboardingBottomBar(
+-                leadingTitle: "Back",
+-                primaryTitle: "Start 7-day Trial",
+-                isPrimaryEnabled: true,
+-                onLeading: onBack,
+-                onPrimary: onStartTrial
+-            )
+-        }
+-    }
+-
+-    private var verificationSuccessScreen: some View {
+-        OnboardingStepScreen(
+-            systemImage: "checkmark.seal.fill",
+-            title: "Verification Successful",
+-            subtitle: "Your license key is verified. VoiceInk is ready to use on this Mac.",
+-            contentMaxWidth: 560
+-        ) {
+-            OnboardingVerifiedLicenseCard(
+-                licenseKey: licenseViewModel.licenseKey
+-            )
+-        } bottomBar: {
+-            OnboardingBottomBar(
+-                leadingTitle: nil,
+-                primaryTitle: "Finish Onboarding",
+-                isPrimaryEnabled: true,
+-                onLeading: nil,
+-                onPrimary: onFinish
+-            )
+-        }
+-    }
+-}
+diff --git a/VoiceInk/Views/Onboarding/OnboardingView.swift b/VoiceInk/Views/Onboarding/OnboardingView.swift
+index 30bc2b2..716ab43 100644
+--- a/VoiceInk/Views/Onboarding/OnboardingView.swift
++++ b/VoiceInk/Views/Onboarding/OnboardingView.swift
+@@ -164,32 +164,16 @@ struct OnboardingView: View {
+                     )
+                         .transition(.opacity)
+                 case .license:
+-                    OnboardingLicenseScreen(
+-                        licenseViewModel: coordinator.licenseViewModel,
+-                        onBack: {
+-                            coordinator.flow.goToPreviousLicenseStep(
+-                                isTranscriptionModelDownloaded: isTranscriptionModelDownloaded
+-                            )
+-                        },
+-                        onPurchase: {
+-                            coordinator.licenseViewModel.openPurchaseLink()
+-                        },
+-                        onStartTrial: {
+-                            coordinator.flow.startLicenseTrial(
+-                                isTranscriptionModelDownloaded: isTranscriptionModelDownloaded
+-                            ) {
+-                                hasCompletedOnboardingV2 = true
+-                            }
+-                        },
+-                        onActivate: coordinator.flow.activateLicense,
+-                        onFinish: {
++                    // MyInk: экран лицензии/триала удалён. Этот шаг онбординга
++                    // больше ничего не показывает и сразу завершает онбординг.
++                    Color.clear
++                        .onAppear {
+                             coordinator.flow.completeOnboarding(
+                                 isTranscriptionModelDownloaded: isTranscriptionModelDownloaded
+                             ) {
+                                 hasCompletedOnboardingV2 = true
+                             }
+                         }
+-                    )
+                         .transition(.opacity)
                  }
              }
+diff --git a/VoiceInk/Views/Sidebar/AppSidebar.swift b/VoiceInk/Views/Sidebar/AppSidebar.swift
+index 3b15949..5cf3a43 100644
+--- a/VoiceInk/Views/Sidebar/AppSidebar.swift
++++ b/VoiceInk/Views/Sidebar/AppSidebar.swift
+@@ -77,8 +77,7 @@ private extension ViewType {
+     ]
  
--            // MARK: - Power Mode
--            PowerModeSection()
-+            // Power Mode section hidden in this trimmed build
+     static let secondaryItems: [ViewType] = [
+-        .settings,
+-        .license
++        .settings
+     ]
  
-             // MARK: - Interface
-             Section("Interface") {
+     static func assertSidebarItemsCoverAllCases() {
+@@ -98,7 +97,6 @@ private extension ViewType {
+         case .audio: return "mic.fill"
+         case .dictionary: return "text.book.closed.fill"
+         case .settings: return "gearshape.fill"
+-        case .license: return "checkmark.seal.fill"
+         }
+     }
+ 
+@@ -120,8 +118,6 @@ private extension ViewType {
+             return .init(background: AppTheme.Sidebar.transcribeAudio)
+         case .settings:
+             return .init(background: AppTheme.Sidebar.fallback)
+-        case .license:
+-            return .init(background: AppTheme.Sidebar.license)
+         }
+     }
+ }
