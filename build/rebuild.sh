@@ -53,6 +53,23 @@ add_to_search_list() {
   case "$cur" in *"$KC"*) ;; *) security list-keychains -d user -s "$KC" $cur ;; esac
 }
 
+# --- Обезвредить Sparkle ---
+# Иначе при первом запуске автообновление качает «обновление» с официального
+# канала VoiceInk (SUFeedURL в Info.plist) и ПОЛНОСТЬЮ заменяет наш LOCAL_BUILD
+# на официальный нотаризованный VoiceInk (Team V6J6A3VWY2) — с реальным триалом
+# и строкой «Your trial has expired…». Поэтому глушим обновления в собранном .app.
+# Вызывается ДО sign_app: правка Info.plist ломает подпись, а sign_app её заново
+# запечатывает.
+neutralize_sparkle() {
+  local plist="$1/Contents/Info.plist"
+  plutil -remove  SUFeedURL                       "$plist" 2>/dev/null || true
+  plutil -replace SUEnableAutomaticChecks  -bool   false   "$plist" 2>/dev/null || true
+  plutil -replace SUAutomaticallyUpdate    -bool   false   "$plist" 2>/dev/null || true
+  plutil -replace SUEnableInstallerLauncherService -bool false "$plist" 2>/dev/null || true
+  plutil -replace SUScheduledCheckInterval -integer 0       "$plist" 2>/dev/null || true
+  echo "✓ Sparkle обезврежен (SUFeedURL удалён, авто-обновления выключены)"
+}
+
 sign_app() {
   local app="$1"
   security unlock-keychain -p "$KCPW" "$KC"
@@ -74,6 +91,9 @@ if [ "${SKIP_BUILD:-0}" != "1" ]; then
   ( cd "$SRC_DIR" && make local )
 fi
 [ -d "$BUILT" ] || { echo "✗ Не нашёл собранный $BUILT (запусти без SKIP_BUILD)"; exit 1; }
+
+# --- 2.5 Обезвредить Sparkle (до подписи — sign_app заново запечатает Info.plist) ---
+neutralize_sparkle "$BUILT"
 
 # --- 3. Подпись ---
 sign_app "$BUILT"
